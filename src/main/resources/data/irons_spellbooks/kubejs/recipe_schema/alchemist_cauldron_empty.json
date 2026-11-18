@@ -1,0 +1,26 @@
+{
+	"keys": [
+		{
+			"name": "result",
+			"role": "output",
+			"type": "item_stack"
+		},
+		{
+			"name": "input",
+			"role": "input",
+			"type": "ingredient"
+		},
+		{
+			"name": "fluid",
+			"type": "fluid_stack"
+		},
+		{
+			"name": "sound",
+			"type": {
+				"type": "registry_element",
+				"registry": "minecraft:sound_event"
+			},
+			"default_optional": true
+		}
+	]
+}
