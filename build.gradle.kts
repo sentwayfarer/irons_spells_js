@@ -23,6 +23,7 @@ val modDescription: String by project
 
 val rhino_version: String by project
 val ironsSpellbooksVersion: String by project
+val ironsSpellbooksMinVersion: String by project
 val ironsSpellbooksFileId: String by project
 val kubejsVersion: String by project
 val entityjs_artifact_id: String by project
@@ -117,7 +118,7 @@ dependencies {
 //    runtimeOnly("curse.maven:emi-580555:6205506")
 //    runtimeOnly("curse.maven:tmrv-1194921:6269681")
     runtimeOnly("curse.maven:jade-324717:5591256")
-    runtimeOnly("curse.maven:probejs-585406:7105159")
+    runtimeOnly("curse.maven:probejs-585406:8304356")
 
     testImplementation("org.junit.jupiter:junit-jupiter:5.10.2")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
@@ -138,7 +139,7 @@ tasks {
             "mod_version" to modVersion,
             "mod_authors" to modAuthors,
             "mod_description" to modDescription,
-            "irons_spellbooks_version" to ironsSpellbooksVersion,
+            "irons_spellbooks_min_version" to ironsSpellbooksMinVersion,
             "kubejs_version" to kubejsVersion
         )
 

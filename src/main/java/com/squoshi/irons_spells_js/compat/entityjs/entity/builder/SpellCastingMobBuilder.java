@@ -3,18 +3,17 @@ package com.squoshi.irons_spells_js.compat.entityjs.entity.builder;
 import dev.latvian.mods.kubejs.typings.Info;
 import net.liopyu.entityjs.builders.living.entityjs.PathfinderMobBuilder;
 import net.liopyu.entityjs.entities.living.entityjs.IAnimatableJS;
+import net.liopyu.entityjs.util.BooleanCallback;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.PathfinderMob;
 
 import java.util.function.Consumer;
-import java.util.function.Function;
-import java.util.function.Predicate;
 
 @SuppressWarnings("unused")
 public abstract class SpellCastingMobBuilder<T extends PathfinderMob & IAnimatableJS> extends PathfinderMobBuilder<T> {
     public transient Consumer<LivingEntity> onCancelledCast;
-    public transient Predicate<LivingEntity> isCasting;
+    public transient BooleanCallback<LivingEntity> isCasting;
 
     public SpellCastingMobBuilder(ResourceLocation i) {
         super(i);
@@ -29,7 +28,7 @@ public abstract class SpellCastingMobBuilder<T extends PathfinderMob & IAnimatab
             });
             ```
             """)
-    public SpellCastingMobBuilder<T> isCasting(Predicate<LivingEntity> isCasting){
+    public SpellCastingMobBuilder<T> isCasting(BooleanCallback<LivingEntity> isCasting){
         this.isCasting = isCasting;
         return this;
     }

@@ -89,7 +89,7 @@ side = "BOTH"
 modId = "irons_spellbooks"
 type = "required"
 # This version range declares a minimum of the current minecraft version up to but not including the next major version
-versionRange = "[${irons_spellbooks_version},)"
+versionRange = "[${irons_spellbooks_min_version},)"
 ordering = "NONE"
 side = "BOTH"
 
